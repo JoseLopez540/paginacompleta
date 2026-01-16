@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulario</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+<h1>Portal de Informática</h1>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="multimedia.html">Multimedia</a></li>
+<li><a href="registro.html">Formulario</a></li>
+<li><a href="juego.html">Juego</a></li>
+</ul>
+</nav>
+</header>
+<div class="espacio-menu"></div>
+
+<main>
+<section>
+<h2>Formulario</h2>
+ <h3>Evaluación de Diseño Web – Opción Múltiple</h3>
+
+<form action="https://formspree.io/f/mjggkdbn" id="formDisenoWeb" method="post" onsubmit="mostrarGracias()">
+
+
+<p>1. ¿Cuál de estos es un lenguaje de marcado?</p>
+<label><input type="radio" name="p1"> HTML</label><br>
+<label><input type="radio" name="p1"> CSS</label><br>
+<label><input type="radio" name="p1"> JavaScript</label>
+
+<p>2. ¿Cuáles son hojas de estilo? (puedes marcar varias)</p>
+<label><input type="checkbox" name="p2"> CSS</label><br>
+<label><input type="checkbox" name="p2"> HTML</label><br>
+<label><input type="checkbox" name="p2"> Sass</label>
+
+<p>3. ¿Qué etiqueta se usa para insertar imágenes?</p>
+<label><input type="radio" name="p3"> &lt;img&gt;</label><br>
+<label><input type="radio" name="p3"> &lt;picture&gt;</label><br>
+<label><input type="radio" name="p3"> &lt;video&gt;</label>
+
+<p>4. ¿Cuáles de estos son contenedores semánticos?</p>
+<label><input type="checkbox" name="p4"> &lt;header&gt;</label><br>
+<label><input type="checkbox" name="p4"> &lt;main&gt;</label><br>
+<label><input type="checkbox" name="p4"> &lt;div&gt;</label>
+
+<p>5. ¿Qué propiedad CSS cambia el color del texto?</p>
+<label><input type="radio" name="p5"> color</label><br>
+<label><input type="radio" name="p5"> background</label><br>
+<label><input type="radio" name="p5"> font-style</label>
+
+<p>6. ¿Qué opciones sirven para hacer diseño responsive? (marca varias)</p>
+<label><input type="checkbox" name="p6"> media queries</label><br>
+<label><input type="checkbox" name="p6"> flexbox</label><br>
+<label><input type="checkbox" name="p6"> table</label>
+
+<p>7. ¿Qué lenguaje se usa para programar la lógica de una página?</p>
+<label><input type="radio" name="p7"> JavaScript</label><br>
+<label><input type="radio" name="p7"> HTML</label><br>
+<label><input type="radio" name="p7"> CSS</label>
+
+<p>8. ¿Qué atributo se usa para texto alternativo en imágenes?</p>
+<label><input type="radio" name="p8"> alt</label><br>
+<label><input type="radio" name="p8"> title</label><br>
+<label><input type="radio" name="p8"> href</label>
+
+<p>9. ¿Cuáles ayudan a mejorar accesibilidad? (marca varias)</p>
+<label><input type="checkbox" name="p9"> Contraste de colores</label><br>
+<label><input type="checkbox" name="p9"> Texto alternativo</label><br>
+<label><input type="checkbox" name="p9"> Solo usar imágenes</label>
+
+<p>10. ¿Qué etiqueta contiene el contenido principal?</p>
+<label><input type="radio" name="p10"> &lt;main&gt;</label><br>
+<label><input type="radio" name="p10"> &lt;footer&gt;</label><br>
+<label><input type="radio" name="p10"> &lt;aside&gt;</label>
+
+<button type="submit" class="btn-enviar">Enviar respuestas</button>
+ 
+ </form>
+
+</section>
+</main>
+
+<footer>© 2024 - Bachillerato Técnico en Informática</footer>
+</body>
+</html>
